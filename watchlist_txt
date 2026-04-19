@@ -1,0 +1,11 @@
+# Polymarket Wallet Watchlist
+# Add one wallet address per line (0x...)
+# Lines starting with # are ignored
+# You can add a label after the address with a space:
+#
+# 0x1234567890abcdef1234567890abcdef12345678 SuspiciousTrader1
+# 0xabcdef1234567890abcdef1234567890abcdef12 BlueHorseshoe86
+#
+# Run: python3 tracker.py watchlist
+# to scan and monitor all wallets listed here.
+ 
